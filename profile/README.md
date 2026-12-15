@@ -1,7 +1,7 @@
 <a href="https://flowos.work">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/flowos-official/.github/main/profile/assets/flowos-logo-dark.svg">
-    <img src="https://raw.githubusercontent.com/flowos-official/.github/main/profile/assets/flowos-logo.svg" alt="FlowOS" height="44">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gethanda/.github/main/profile/assets/flowos-logo-dark.svg">
+    <img src="https://raw.githubusercontent.com/gethanda/.github/main/profile/assets/flowos-logo.svg" alt="Handa" height="44">
   </picture>
 </a>
 
@@ -9,21 +9,21 @@
 ### 국내 제조기업의 원격 AI 부서.
 
 <a href="https://youtu.be/Bz2DAJvoRE4">
-  <img src="https://img.youtube.com/vi/Bz2DAJvoRE4/maxresdefault.jpg" alt="FlowOS Explained in 5 minutes" width="560">
+  <img src="https://img.youtube.com/vi/Bz2DAJvoRE4/maxresdefault.jpg" alt="Handa Explained in 5 minutes" width="560">
 </a>
 
-▶ [Watch: FlowOS Explained in 5 minutes](https://youtu.be/Bz2DAJvoRE4) · [영상 보기](https://youtu.be/Bz2DAJvoRE4)
+▶ [Watch: Handa Explained in 5 minutes](https://youtu.be/Bz2DAJvoRE4) · [영상 보기](https://youtu.be/Bz2DAJvoRE4)
 
 ## English
 
-FlowOS is becoming the remote AI department for Korean manufacturers.
+Handa is becoming the remote AI department for Korean manufacturers.
 
 The people on a factory floor know exactly how the plant runs. Its systems know almost nothing of that, and nobody there can change them. AI models are already capable enough. What's missing is context: what the page doesn't say. You only get context from inside the plant.
 
 | Part | What it does |
 | --- | --- |
-| FlowOS Connect | A small app on a plant computer. People just show how they work. |
-| FlowOS Superbrain | The plant's one source of truth. |
+| Handa Connect | A small app on a plant computer. People just show how they work. |
+| Handa Superbrain | The plant's one source of truth. |
 | Human-approved execution | AI sorts each request, checks it against the plant's rules, writes the code and runs the tests. Before real records change, it's designed to stop for a person's approval. |
 
 One remote AI department: a builder for the software, a defender at the door, and an advisor on what to do next. A plant's data is used only for that plant.
@@ -38,8 +38,8 @@ FlowOS는 국내 제조기업의 원격 AI 부서로 자리 잡고 있습니다.
 
 | 구성 | 하는 일 |
 | --- | --- |
-| FlowOS Connect | 공장 컴퓨터에 깔고 평소 하던 일을 그대로 보여 주면 됩니다. |
-| FlowOS Superbrain | 공장 곳곳에 흩어진 업무 기준을 하나로 모읍니다. |
+| Handa Connect | 공장 컴퓨터에 깔고 평소 하던 일을 그대로 보여 주면 됩니다. |
+| Handa Superbrain | 공장 곳곳에 흩어진 업무 기준을 하나로 모읍니다. |
 | 사람이 승인하는 실행 | AI가 요청을 분류하고, 공장 규칙에 맞는지 확인한 뒤, 코드를 짜고 테스트를 돌립니다. 실제 데이터를 바꾸는 일은 사람이 승인하도록 설계합니다. |
 
 원격 AI 부서가 필요한 소프트웨어를 만들고, 공장 데이터를 지키고, 어디부터 고칠지 조언합니다. 한 공장의 데이터는 그 공장 일에만 씁니다.
