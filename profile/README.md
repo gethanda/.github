@@ -1,47 +1,52 @@
-<a href="https://flowos.work">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gethanda/.github/main/profile/assets/flowos-logo-dark.svg">
-    <img src="https://raw.githubusercontent.com/gethanda/.github/main/profile/assets/flowos-logo.svg" alt="Handa" height="44">
-  </picture>
-</a>
+<p align="center">
+  <a href="https://gethanda.com"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gethanda/.github/main/profile/assets/handa-wordmark-dark.svg">
+    <img src="https://raw.githubusercontent.com/gethanda/.github/main/profile/assets/handa-wordmark.svg" alt="Handa" height="64">
+  </picture></a>
+</p>
 
-### The remote AI department for Korean manufacturers.
-### 국내 제조기업의 원격 AI 부서.
+<p align="center"><b>Say it. It's done.</b> · <b>말하면, 한다.</b> · <b>言えば、やる。</b></p>
 
-<a href="https://youtu.be/Bz2DAJvoRE4">
-  <img src="https://img.youtube.com/vi/Bz2DAJvoRE4/maxresdefault.jpg" alt="Handa Explained in 5 minutes" width="560">
-</a>
+<p align="center">
+  <a href="https://gethanda.com/en">Website</a> ·
+  <a href="https://x.com/Handa__Official">X</a> ·
+  <a href="https://www.linkedin.com/company/gethanda">LinkedIn</a> ·
+  <a href="https://github.com/gethanda/handa-daily">Handa Daily</a> ·
+  <a href="mailto:hello@gethanda.com">hello@gethanda.com</a>
+</p>
 
-▶ [Watch: Handa Explained in 5 minutes](https://youtu.be/Bz2DAJvoRE4) · [영상 보기](https://youtu.be/Bz2DAJvoRE4)
+---
 
-## English
+### English
 
-Handa is becoming the remote AI department for Korean manufacturers.
+**Handa is an AI software factory run by people, for small and mid-sized companies.** We look after your development, cybersecurity and AI strategy.
 
-The people on a factory floor know exactly how the plant runs. Its systems know almost nothing of that, and nobody there can change them. AI models are already capable enough. What's missing is context: what the page doesn't say. You only get context from inside the plant.
+You tell us what's stuck; we build the software, and a person checks and signs off before anything changes.
 
-| Part | What it does |
+| You say | We do |
 | --- | --- |
-| Handa Connect | A small app on a plant computer. People just show how they work. |
-| Handa Superbrain | The plant's one source of truth. |
-| Human-approved execution | AI sorts each request, checks it against the plant's rules, writes the code and runs the tests. Before real records change, it's designed to stop for a person's approval. |
+| We retype every order that comes in by fax. | Reads the order, drafts the order sheet and marks the lines where the price is off. |
+| We read drawings and type the cut list into Excel. | Pulls the cut list from the drawing file and marks the cells it isn't sure of. A person checks it. |
+| We copy receipts and invoices into the books one by one. | Reads the receipt, drafts the entry and waits for a person to approve it. |
 
-One remote AI department: a builder for the software, a defender at the door, and an advisor on what to do next. A plant's data is used only for that plant.
+We work with companies in Korea, Japan, the US and Dubai. [Request a 30-minute call](https://gethanda.com/en).
 
-[Website](https://flowos.work/en) · [LinkedIn](https://www.linkedin.com/company/flowos-work/) · [YouTube](https://www.youtube.com/@FlowOS_Work) · [X](https://x.com/flowos_work) · [official@flowos.work](mailto:official@flowos.work)
+### 한국어
 
-## 한국어
+**한다는 사람이 운영하는 중소기업의 AI 소프트웨어 공장입니다.** 개발, 보안, AI 전략을 맡습니다.
 
-FlowOS는 국내 제조기업의 원격 AI 부서로 자리 잡고 있습니다.
+막히는 일을 말씀하시면 AI가 프로그램을 만들고, 사람이 검사하고 결재합니다. 팩스 주문 재입력, 도면에서 가공 목록 옮기기, 영수증 장부 정리처럼 매일 반복되는 일부터 시작합니다.
 
-현장 사람들은 공장이 어떻게 도는지 정확히 압니다. 하지만 시스템은 그걸 거의 모르고, 공장 안에는 고칠 사람도 없습니다. AI 모델은 이미 충분히 똑똑합니다. 진짜 문제는 AI의 성능이 아니라 현장의 맥락, 즉 문서에 적히지 않은 앞뒤 사정을 모른다는 점입니다. 이 맥락을 알려면 공장 안으로 들어가야 합니다.
+[30분 상담 신청](https://gethanda.com)
 
-| 구성 | 하는 일 |
-| --- | --- |
-| Handa Connect | 공장 컴퓨터에 깔고 평소 하던 일을 그대로 보여 주면 됩니다. |
-| Handa Superbrain | 공장 곳곳에 흩어진 업무 기준을 하나로 모읍니다. |
-| 사람이 승인하는 실행 | AI가 요청을 분류하고, 공장 규칙에 맞는지 확인한 뒤, 코드를 짜고 테스트를 돌립니다. 실제 데이터를 바꾸는 일은 사람이 승인하도록 설계합니다. |
+### 日本語
 
-원격 AI 부서가 필요한 소프트웨어를 만들고, 공장 데이터를 지키고, 어디부터 고칠지 조언합니다. 한 공장의 데이터는 그 공장 일에만 씁니다.
+**Handaは、人が動かす、中小企業のためのAIソフトウェア工場です。** 開発、セキュリティ、AI戦略を担います。
 
-[웹사이트](https://flowos.work/ko) · [링크드인](https://www.linkedin.com/company/flowos-work/) · [유튜브](https://www.youtube.com/@FlowOS_Work) · [X](https://x.com/flowos_work) · [official@flowos.work](mailto:official@flowos.work)
+困っている仕事を伝えていただければ、AIがソフトウェアを作り、人が確認して承認します。FAX注文の打ち直し、図面からの加工リスト作成、領収書の記帳など、毎日の手作業から始めます。
+
+[30分の相談を申し込む](https://gethanda.com/ja)
+
+---
+
+<p align="center"><sub>Every day, <a href="https://github.com/gethanda/handa-daily">Handa Daily</a> explains what trending news in Korea, Japan and the US means for small and mid-sized companies, in three languages.</sub></p>
