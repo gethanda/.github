@@ -1,0 +1,6 @@
+name: Request
+description: Something that should exist
+labels: [enhancement]
+body:
+  - {type: textarea, id: who, attributes: {label: Who needs it and why}, validations: {required: true}}
+  - {type: textarea, id: done, attributes: {label: How we will know it works}, validations: {required: true}}
