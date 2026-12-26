@@ -58,4 +58,4 @@ Handaは、人が運営する、中小企業向けのAIソフトウェア工場�
 
 ---
 
-<p align="center"><sub><a href="https://gethanda.com">gethanda.com</a> · <a href="https://www.linkedin.com/company/gethanda">LinkedIn</a> · <a href="https://x.com/Handa__Official">X</a> · <a href="https://www.youtube.com/@gethanda">YouTube</a> · <a href="https://www.instagram.com/handa.global/">Instagram</a> · <a href="https://blog.naver.com/expertgeneralist">네이버 블로그</a> · <a href="https://github.com/gethanda/handa-daily">Handa Daily</a> · <a href="mailto:hello@gethanda.com">hello@gethanda.com</a></sub></p>
+<p align="center"><sub><a href="https://gethanda.com">gethanda.com</a> · <a href="https://www.linkedin.com/company/gethanda">LinkedIn</a> · <a href="https://x.com/Handa__Official">X</a> · <a href="https://www.youtube.com/@gethanda">YouTube</a> · <a href="https://www.instagram.com/handa.global/">Instagram</a> · <a href="https://blog.naver.com/handa_global">네이버 블로그</a> · <a href="https://github.com/gethanda/handa-daily">Handa Daily</a> · <a href="mailto:hello@gethanda.com">hello@gethanda.com</a></sub></p>
