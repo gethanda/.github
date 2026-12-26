@@ -1,52 +1,61 @@
 <p align="center">
   <a href="https://gethanda.com"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gethanda/.github/main/profile/assets/handa-wordmark-dark.svg">
-    <img src="https://raw.githubusercontent.com/gethanda/.github/main/profile/assets/handa-wordmark.svg" alt="Handa" height="64">
+    <img src="https://raw.githubusercontent.com/gethanda/.github/main/profile/assets/handa-wordmark.svg" alt="Handa" height="56">
   </picture></a>
 </p>
 
-<p align="center"><b>Say it. It's done.</b> · <b>말하면, 한다.</b> · <b>言えば、やる。</b></p>
+**Handa (한다) builds and runs custom software for small and mid-sized companies: orders, drawings, stock records, receipts. When it isn't sure, it stops and asks a person.**
 
-<p align="center">
-  <a href="https://gethanda.com/en">Website</a> ·
-  <a href="https://x.com/Handa__Official">X</a> ·
-  <a href="https://www.linkedin.com/company/gethanda">LinkedIn</a> ·
-  <a href="https://github.com/gethanda/handa-daily">Handa Daily</a> ·
-  <a href="mailto:hello@gethanda.com">hello@gethanda.com</a>
-</p>
+중소기업 업무 프로그램 개발·운영 · 中小企業の業務ソフト開発・運用
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gethanda/.github/main/profile/assets/drawing-to-list-dark.gif">
+  <img src="https://raw.githubusercontent.com/gethanda/.github/main/profile/assets/drawing-to-list-light.gif" alt="Rows from a pipe drawing fill a cut list. Row L-07 has two lengths on the drawing, 2,350 and 2,530. The list stops at an empty length cell, circles it in red and asks which one is right. / 배관 도면의 L-07에 길이가 2,350과 2,530 두 개 적혀 있어, 가공 목록이 빈칸에서 멈추고 사람에게 묻습니다. / 配管図面のL-07に2,350と2,530の2つの長さがあり、加工リストは空欄で止まって担当者に確認します。" width="838">
+</picture>
+
+<sub>An animated version of the example on <a href="https://gethanda.com/en">gethanda.com</a>. Not a screen recording.</sub>
+
+When it isn't sure, it marks the cell and shows the spot on the drawing. A person checks every row before anything is cut.
+
+[한국어](#한국어) · [日本語](#日本語) · [English](#english)
 
 ---
 
 ### English
 
-**Handa is an AI software factory run by people, for small and mid-sized companies.** We look after your development, cybersecurity and AI strategy.
+Handa is an AI software factory run by people: development, cybersecurity and AI strategy. AI builds it. A person approves it.
 
-You tell us what's stuck; we build the software, and a person checks and signs off before anything changes.
+| You keep | We add | A person still does |
+| --- | --- | --- |
+| Your current software. We only read its records. | A program that drafts the order sheet, cut list or entry | Checks the whole list, starting with the marked cells, and approves it |
 
-| You say | We do |
-| --- | --- |
-| We retype every order that comes in by fax. | Reads the order, drafts the order sheet and marks the lines where the price is off. |
-| We read drawings and type the cut list into Excel. | Pulls the cut list from the drawing file and marks the cells it isn't sure of. A person checks it. |
-| We copy receipts and invoices into the books one by one. | Reads the receipt, drafts the entry and waits for a person to approve it. |
-
-We work with companies in Korea, Japan, the US and Dubai. [Request a 30-minute call](https://gethanda.com/en).
+[Request a 30-minute call](https://gethanda.com/en#ask) · [How we handle your data](https://gethanda.com/en/security)
 
 ### 한국어
 
-**한다는 사람이 운영하는 중소기업의 AI 소프트웨어 공장입니다.** 개발, 보안, AI 전략을 맡습니다.
+위 그림: 도면 한 장에 L-07의 길이가 두 개라서, 목록이 그 칸을 비워 두고 멈춥니다. 어느 값인지는 사람이 정합니다. 홈페이지의 예시를 움직이는 그림으로 만든 것이며 화면 녹화가 아닙니다.
 
-막히는 일을 말씀하시면 AI가 프로그램을 만들고, 사람이 검사하고 결재합니다. 팩스 주문 재입력, 도면에서 가공 목록 옮기기, 영수증 장부 정리처럼 매일 반복되는 일부터 시작합니다.
+한다는 사람이 운영하는 중소기업의 AI 소프트웨어 공장입니다. 개발, 보안, AI 전략까지 챙깁니다. AI가 만들고, 사람이 결재합니다.
 
-[30분 상담 신청](https://gethanda.com)
+- **지금 쓰는 프로그램은 그대로 쓰시면 됩니다.** 저희는 기록을 읽기만 합니다. 바꿔야 할 때는 먼저 점검하고, 사람이 결재해야 바뀝니다.
+- **확실하지 않으면 멈추고 묻습니다.** 그 칸에 표시를 붙이고 도면의 그 자리를 보여 줍니다.
+- **자르기 전에 사람이 전체를 확인합니다.** 표시된 칸부터 보고, 나머지 줄도 봅니다.
+
+[30분 상담 신청](https://gethanda.com/#ask) · [자료와 보안](https://gethanda.com/security)
 
 ### 日本語
 
-**Handaは、人が動かす、中小企業のためのAIソフトウェア工場です。** 開発、セキュリティ、AI戦略を担います。
+上の図：1枚の図面にL-07の長さが2つあるため、リストはその欄を空けたまま止まります。どちらの値にするかは人が決めます。サイトの例を動画にしたもので、画面の録画ではありません。
 
-困っている仕事を伝えていただければ、AIがソフトウェアを作り、人が確認して承認します。FAX注文の打ち直し、図面からの加工リスト作成、領収書の記帳など、毎日の手作業から始めます。
+Handaは、人が運営する、中小企業向けのAIソフトウェア工場です。業務ソフトの開発・運用からセキュリティ、AI戦略まで一貫して担います。AIがつくり、人が承認します。
 
-[30分の相談を申し込む](https://gethanda.com/ja)
+- **現在お使いのシステムはそのままご利用いただけます。** 原則として参照（読み取り）のみとし、データの更新が必要な場合も、事前点検のうえご担当者の承認を経て反映します。
+- **判別が難しい箇所は、止めて確認します。** 不確かな箇所には印が付き、図面の該当部分と照合できます。
+- **切断前に、担当者が全項目を確認します。** 印の付いた箇所から見て、残りの行も確認します。
+
+[初回相談（30分）](https://gethanda.com/ja#ask) · [セキュリティ](https://gethanda.com/ja/security)
 
 ---
 
-<p align="center"><sub>Every day, <a href="https://github.com/gethanda/handa-daily">Handa Daily</a> explains what trending news in Korea, Japan and the US means for small and mid-sized companies, in three languages.</sub></p>
+<p align="center"><sub><a href="https://gethanda.com">gethanda.com</a> · <a href="https://www.linkedin.com/company/gethanda">LinkedIn</a> · <a href="https://x.com/Handa__Official">X</a> · <a href="https://www.youtube.com/@gethanda">YouTube</a> · <a href="https://www.instagram.com/handa.global/">Instagram</a> · <a href="https://blog.naver.com/expertgeneralist">네이버 블로그</a> · <a href="https://github.com/gethanda/handa-daily">Handa Daily</a> · <a href="mailto:hello@gethanda.com">hello@gethanda.com</a></sub></p>
